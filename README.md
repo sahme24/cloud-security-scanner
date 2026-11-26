@@ -30,3 +30,10 @@ pytest -q
 ```
 
 Tests use moto to mock S3, IAM and STS locally.
+
+## Results
+
+Live AWS account scan: 4 findings before remediation (1 CRITICAL, 1 HIGH, 2 MEDIUM), 0 after.
+
+- Before: docs/scan-before.txt
+- After: docs/scan-after.txt

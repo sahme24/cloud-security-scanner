@@ -1,0 +1,4 @@
+Scanning account 665549645977 ...
+
+Summary: {"CRITICAL": 0, "HIGH": 0, "MEDIUM": 0, "LOW": 0}
+Reports: reports/cloudsentry_20261126T211455Z.json and reports/cloudsentry_20261126T211455Z.csv

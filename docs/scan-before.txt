@@ -1,0 +1,12 @@
+Scanning account 665549645977 ...
+[CRITICAL] IAM_WILDCARD_ACTION | arn:aws:iam::665549645977:policy/TooBroad
+    Allows every action on every resource (full admin)
+[HIGH] S3_ACCOUNT_PAB_MISSING | account:665549645977
+    No account level S3 Block Public Access configuration exists
+[MEDIUM] S3_BUCKET_PAB_MISSING | s3://cloudsentry-test-13399
+    Bucket has no Block Public Access configuration
+[MEDIUM] IAM_SERVICE_WILDCARD | user/dev-intern (inline: s3all)
+    Allows all s3 actions (s3:*) on: *
+
+Summary: {"CRITICAL": 1, "HIGH": 1, "MEDIUM": 2, "LOW": 0}
+Reports: reports/cloudsentry_20261126T211214Z.json and reports/cloudsentry_20261126T211214Z.csv
